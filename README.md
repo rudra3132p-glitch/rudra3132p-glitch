@@ -183,12 +183,12 @@ Intelligent workflow automation platform with Python backend and Next.js fronten
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rudra3132p-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=3B82F6&text_color=C9D1D9&ring_color=6C63FF" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=rudra3132p-glitch&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=3B82F6&currStreakLabel=6C63FF&sideLabels=C9D1D9&dates=8B949E" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rudra3132p-glitch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.vercel.app/?user=rudra3132p-glitch&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra3132p-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9&langs_count=8" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra3132p-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
@@ -203,7 +203,7 @@ Intelligent workflow automation platform with Python backend and Next.js fronten
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rudra3132p-glitch&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" />
+<img src="https://github-profile-trophy.vercel.app/?username=rudra3132p-glitch&theme=tokyonight&no-frame=true&no-bg=true" alt="Trophies" />
 
 </div>
 
