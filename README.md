@@ -202,9 +202,7 @@ Intelligent workflow automation platform with Python backend and Next.js fronten
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Developer-Level_99-6C63FF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Code_Quality-Excellent-3B82F6?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Bugs-Zero-06B6D4?style=for-the-badge&logo=bug&logoColor=white&labelColor=0D1117" />
+<img src="https://github-profile-trophy.vercel.app/?username=rudra3132p-glitch&theme=tokyonight&no-frame=true&no-bg=true" alt="GitHub Trophies" />
 
 </div>
 
