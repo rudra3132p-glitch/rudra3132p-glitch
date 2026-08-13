@@ -183,12 +183,11 @@ Intelligent workflow automation platform with Python backend and Next.js fronten
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rudra3132p-glitch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.vercel.app/?user=rudra3132p-glitch&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudra3132p-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<div align="center">
+  <img src="https://img.shields.io/github/stars/rudra3132p-glitch?style=for-the-badge&color=6C63FF&labelColor=0D1117&logo=github" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/rudra3132p-glitch?style=for-the-badge&color=3B82F6&labelColor=0D1117&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/repos/rudra3132p-glitch?style=for-the-badge&color=06B6D4&labelColor=0D1117&logo=github" alt="Repositories" />
+</div>
 
 <br/><br/>
 
@@ -203,7 +202,9 @@ Intelligent workflow automation platform with Python backend and Next.js fronten
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rudra3132p-glitch&theme=tokyonight&no-frame=true&no-bg=true" alt="Trophies" />
+  <img src="https://img.shields.io/badge/Developer-Level_99-6C63FF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Code_Quality-Excellent-3B82F6?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Bugs-Zero-06B6D4?style=for-the-badge&logo=bug&logoColor=white&labelColor=0D1117" />
 
 </div>
 
