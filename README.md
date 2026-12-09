@@ -313,23 +313,18 @@ Automated GitHub contribution tracker, logging tools, and PowerShell workflow sc
 <div align="center">
   <img src="https://img.shields.io/github/stars/rudra3132p-glitch?style=for-the-badge&color=6C63FF&labelColor=0D1117&logo=github" alt="Total Stars" />
   <img src="https://img.shields.io/github/followers/rudra3132p-glitch?style=for-the-badge&color=3B82F6&labelColor=0D1117&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/repos/rudra3132p-glitch?style=for-the-badge&color=06B6D4&labelColor=0D1117&logo=github" alt="Repositories" />
-</div>
-
-<br/><br/>
-
-<!-- Activity Graph -->
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=rudra3132p-glitch&bg_color=0D1117&color=6C63FF&line=3B82F6&point=FFFFFF&area_color=6C63FF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
-
+  <img src="https://img.shields.io/badge/Projects-15%20Built-06B6D4?style=for-the-badge&logo=github&labelColor=0D1117" alt="Projects Built" />
 </div>
 
 <br/>
 
-## 🏆 GitHub Trophies
+<!-- GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=rudra3132p-glitch&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=3B82F6&currStreakLabel=06B6D4" alt="GitHub Streak Stats" />
 
-<div align="center">
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=rudra3132p-glitch&theme=tokyonight&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+<!-- Contribution Heatmap -->
+<img width="95%" src="https://ghchart.rshah.org/6C63FF/rudra3132p-glitch" alt="Rudra's GitHub Contribution Chart" />
 
 </div>
 
